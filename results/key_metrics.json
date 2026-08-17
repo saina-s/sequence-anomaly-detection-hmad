@@ -1,0 +1,19 @@
+{
+  "wafer_official_test": {
+    "n_test": 6164,
+    "n_normal": 5499,
+    "n_anomaly": 665,
+    "ocsvm_window_summary_roc_auc": 0.9958494162301553,
+    "hmad_roc_auc": 0.3401624628948257,
+    "hmad_all_one_ablation_roc_auc": 0.5123496138053809
+  },
+  "gaussian_20_step_block_at_10_percent_contamination": {
+    "sequence_level_roc_auc_all_compared_detectors": 1.0,
+    "viterbi_localization_precision": 0.9924736578023081,
+    "viterbi_localization_recall": 0.989,
+    "viterbi_localization_f1": 0.990733784122214
+  },
+  "supplementary_gaussian_5_step_block": {
+    "hmad_roc_auc": 0.5253555555555556
+  }
+}
